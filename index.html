@@ -294,11 +294,11 @@ footer .fnames{font-family:var(--f-display);font-style:italic;font-size:1.15rem;
 .fam{display:grid;grid-template-columns:1fr auto 1fr;grid-template-areas:"n1 a n2" "p1 a p2";align-items:center;column-gap:48px;max-width:960px;margin:44px auto 0}
 .fam>:nth-child(1){grid-area:n1}.fam>:nth-child(2){grid-area:p1}.fam>:nth-child(3){grid-area:a;margin:0}.fam>:nth-child(4){grid-area:n2}.fam>:nth-child(5){grid-area:p2}
 .fam .nm{font-size:clamp(2.6rem,4vw,3.6rem)}
-.evs{grid-template-columns:repeat(2,1fr);gap:32px;align-items:start;margin-top:56px}
+.evs{grid-template-columns:minmax(0,540px);justify-content:center;gap:32px;align-items:start;margin-top:56px}
 .ev-b{padding:22px 20px 26px}
 .ev-b h3{font-size:2rem}
 .rows div{grid-template-columns:64px 1fr}
-#wardrobe{display:grid;grid-template-columns:repeat(2,1fr);gap:32px;align-items:start;margin-top:48px}
+#wardrobe{display:grid;grid-template-columns:minmax(0,540px);justify-content:center;gap:32px;align-items:start;margin-top:48px}
 #wardrobe .wf{margin-top:0}
 form{max-width:480px}
 .flogo{width:340px}
@@ -560,7 +560,7 @@ $$('.rv').forEach(el=>io.observe(el));
 
 /* ---------- RSVP ---------- */
 const FORM='https://docs.google.com/forms/d/e/1FAIpQLSd4lsoj55BihPfBlP59y94ZVObSuQJYnwgtC7a89crS5ZstQQ/viewform';
-const E={name:'entry.2025107922',att:'entry.647840402',ev:'entry.714517165',n:'entry.1093217437'};
+const E={name:'entry.1496481930',att:'entry.1266664491',n:'entry.1258172019'};
 const form=$('#rsvp'), send=$('#send'), err=$('#err');
 let guests=1;
 function att(){return form.att.value==='yes'}
